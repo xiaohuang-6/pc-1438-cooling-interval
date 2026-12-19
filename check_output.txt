@@ -1,0 +1,7 @@
+PASS direct cooling and reheating doses and kinetic reconstruction
+certified total C <= 2500 H = 45000 A < 5805 K/s
+certified increment C <= 2500 H = 45000 A < 5807 K/s
+certified fresh C <= 2500 H = 45000 A < 6416 K/s
+certified total C <= 5000 H = 50000 A < 9588 K/s
+illustrative endpoints at A = 5000 K/s 2059 8562 K/s
+PASS exact ceiling checks and numerical endpoint checks
